@@ -15,7 +15,7 @@
 - 🌐 Skilled with **React, Tailwind CSS, Laravel, CodeIgniter**
 - 🗄️ Proficient in **MS SQL, MySQL, SQLite**
 - 🎨 Multimedia editing using **Adobe Suite (Premiere, After Effects, Photoshop, Illustrator)**
-- 🔧 Freelance **hardware technician** since 2017
+- 🔧 Freelance **Hardware Computer Technician** since 2017
 
 ---
 
@@ -31,12 +31,15 @@
 ![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat&logo=laravel&logoColor=white)
 ![CodeIgniter](https://img.shields.io/badge/CodeIgniter-EF4223?style=flat&logo=codeigniter&logoColor=white)
 ![React](https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=black)
-![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat&logo=tailwind-css&logoColor=white)
+![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat&logo=tailwind-css&logoColor=white)  
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat&logo=springboot&logoColor=white)
+![Oracle Xstore POS](https://img.shields.io/badge/Oracle_Xstore_POS-F80000?style=flat&logo=oracle&logoColor=white)
 
 **Databases**  
 ![MySQL](https://img.shields.io/badge/MySQL-005C84?style=flat&logo=mysql&logoColor=white)
 ![MS SQL](https://img.shields.io/badge/MS%20SQL-CC2927?style=flat&logo=microsoft-sql-server&logoColor=white)
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat&logo=sqlite&logoColor=white)
+![Oracle SQL Developer](https://img.shields.io/badge/Oracle_SQL_Developer-F80000?style=flat&logo=oracle&logoColor=white)
 
 **Tools**  
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
